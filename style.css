@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container1{
+    display: flex;
+    padding: 20px 8%;
+    justify-content: space-between;
+    top: 0;
+    background-color: white;
+    position: fixed;
+    z-index: 1;
+    width: 100%;
+
+}
+.logo{
+    text-decoration: none;
+    font-size: 30px;
+    color: rgb(86, 86, 255);
+}
+.navLinks{
+    display: flex;
+}
+.links{
+    list-style: none;
+    padding: 5px 25px;
+}
+.link{
+    text-decoration: none;
+    font-size:20px ;
+    color: black;
+}
+.navBtn{
+    border: solid 1px;
+    padding: 10px 17px;
+    border-radius: 10px;
+    background-color: white;
+    border-color: blue;
+    margin-right: 20px;
+}
+#navBtn{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+
+}
+.heroSection{
+    background-color: rgb(157, 157, 247);
+    margin-top: 80px;
+}
+.container2{
+    margin-top: 20px;
+    display: flex;
+    margin-right: 100px;
+    /* border: solid 1px; */
+    border-radius: 15px;
+    margin-left: 100px;
+    background-color: white;
+    
+}
+.heroText{
+    flex: 1;
+}
+.heroImg{
+    flex: 1;
+}
+.img1{
+    width: 100%;
+    height: fit-content;
+    border: solid 1px white;
+    border-radius: 15px;
+    padding:20px;
+}
+.HBtn1{
+    padding: 10px 20px;
+    border:solid 1px blue;
+    border-radius: 15px;
+    background-color: white;
+}
+.HBtn2{
+    padding: 10px 20px;
+    border:solid 1px blue;
+    border-radius: 15px;
+    background-color: white;
+}
+#HBtn1{
+    text-decoration: none;
+}
+#HBtn1{
+    text-decoration: none;
+}
+.container3{
+    display: flex;
+    gap: 30px;
+    padding: 20px 8%;
+}
+.card{
+    flex: 1;
+    padding: 20px;
+    height: 300px;
+    border: solid 1px;
+    border-radius: 15px;
+}
